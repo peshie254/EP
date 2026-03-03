@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.hero {
+    width: 60%;
+    margin: 100px auto;   /* space top and bottom */
+    padding: 50px 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: black;
+    border-radius: 15px;
+
+    /* Box shadow only around content */
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+    /* box-shadow: 
+    0 0 10px white,
+    0 0 20px white,
+    0 0 40px red; */
+}
+
+.names {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: red;
+    color: white;
+}
+
+.photo-section img {
+    width: 300px;
+    height: 320px;
+    margin-top: 50px;
+    border-radius: 10px;
+    border: 2px solid white;
+}
+
+.message {
+    margin: 50px;
+    font-size: 18px;
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    color: red;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
